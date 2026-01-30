@@ -1,0 +1,12 @@
+# Ignore the Evidence folder (Privacy!)
+Evidence/
+
+# Ignore Python system files
+__pycache__/
+*.pyc
+
+# Ignore the virtual environment folder we created
+venv/
+
+# Ignore the HoneyFolder (optional, so you start fresh)
+HoneyFolder/
